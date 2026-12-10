@@ -1,0 +1,14 @@
+*.uvguix*
+*.uvoptx
+*.workspace
+*.pdsbak
+*.sdf
+*.log
+*.o
+*.axf
+*.lst
+*.map
+
+firmware/Drivers/CMSIS/DSP_Lib/
+firmware/Drivers/CMSIS/Lib/
+
